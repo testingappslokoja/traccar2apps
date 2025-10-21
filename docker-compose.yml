@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  traccar:
+    image: traccar/traccar:6.10
+    container_name: traccar
+    ports:
+      - "8082:8082" # Web interface and API
+      - "5000-5050:5000-5050" # GPS device ports (adjust as needed)
+    volumes:
+      - ./traccar.xml:/opt/traccar/conf/traccar.xml:ro
+      - traccar_data:/opt/traccar/data
+    # No database environment variables needed for H2 as it's default
+    restart: always
+
+volumes:
+  traccar_data:
