@@ -1,0 +1,223 @@
+Design a user-friendly mobile application that streamlines the process of ordering and tracking cooking gas cylinder refills, based on the services offered by GazHub. The app should prioritize a clean, intuitive, and efficient user experience.
+
+Core Functionality & User Flow
+Onboarding & User Authentication:
+
+User Registration: Allow new users to sign up with their name, email, phone number, and password.
+
+Login: Enable existing users to log in securely.
+
+Password Reset: Implement a feature to reset forgotten passwords.
+
+Product Selection & Ordering:
+
+Cylinder Selection: A clear interface with a dropdown menu allowing users to select a gas cylinder size from a range of 3kg minimum to 50kg maximum.
+
+Dynamic Image Display: When a user selects a cylinder size from the dropdown, the app should immediately load and display a corresponding image of a gas cylinder with the selected size clearly visible on the tank.     * Dynamic Pricing: The app will calculate and display the price based on the current rate of ₦1,650 per kg.
+
+Delivery Prompt: After the user selects a cylinder size, the app must always prompt them to choose between Standard Delivery or Express Delivery.
+
+Cart Calculation: The app will add the chosen delivery fee to the cylinder price in the cart:
+
+Standard Delivery: ₦1,500 fee
+
+Express Delivery: ₦2,000 fee
+
+Quantity: Users can specify the quantity of cylinders they wish to order.
+
+Cart & Checkout:
+
+Cart Summary: The app will have a dedicated cart page displaying a summary of the order. This page should have a clear, table-like layout with the following columns: Product, Price, Quantity, and Subtotal.
+
+LOGIN: The initial step will provide an option for users to log in.
+
+BILLING & SHIPPING: This section will capture the customer's details.
+
+SHIPPING: This section will be highlighted in the navigation. It allows users to specify if they want to ship to a different address and to add special delivery notes.
+
+ORDER INFO: A summary page to review all order details before final confirmation. It should have a table with Product and Subtotal columns. The product entry, for example, "Cooking Gas Cylinder Refills x 1," should also show the Cylinder Size (e.g., 3kg). The page will display the subtotal of the items, the shipping fee, and a final Total.
+
+PAYMENT INFO: This final step will be dedicated to payment. Users will select one of the following options using radio buttons:
+
+Direct Bank Transfer (EFT): A sub-section will provide detailed instructions for making a payment, including a bank account list, a reminder to use the Order ID as a reference, and a warning about fraudulent activity.
+
+Cash Payments: A simple option for users to pay with cash upon delivery.
+
+Terms & Conditions: Before placing the order, the user must check a box confirming they have read and agree to the website's terms and conditions.
+
+Place Order: The final step to complete the order is a prominent "PLACE ORDER" button.
+
+Navigation: The checkout pages will include "PREVIOUS," "NEXT," and "BACK TO CART" buttons for easy navigation.
+
+Order Confirmation (Order Received Page):
+
+Upon successful order placement with "Direct Bank Transfer," the app will navigate to an "Order Received" page.
+
+This page should display a "Thank you" message and a summary of the order.
+
+The summary should include: Order Number, Date, Email, Total (the final amount including delivery fee), and Payment Method (e.g., "Direct Bank Transfer (EFT)").
+
+The page will also re-display the bank transfer instructions and bank account details for the user to complete the payment.
+
+
+
+App Concept
+Design a user-friendly mobile application that streamlines the process of ordering and tracking cooking gas cylinder refills, based on the services offered by GazHub. The app should prioritize a clean, intuitive, and efficient user experience.
+
+Core Functionality & User Flow
+Onboarding & User Authentication:
+
+User Registration: Allow new users to sign up with their name, email, phone number, and password.
+
+Login: Enable existing users to log in securely.
+
+Password Reset: Implement a feature to reset forgotten passwords.
+
+Product Selection & Ordering:
+
+Cylinder Selection: A clear interface with a dropdown menu allowing users to select a gas cylinder size from a range of 3kg minimum to 50kg maximum.
+
+Dynamic Image Display: When a user selects a cylinder size from the dropdown, the app should immediately load and display a corresponding image of a gas cylinder with the selected size clearly visible on the tank.     * Dynamic Pricing: The app will calculate and display the price based on the current rate of ₦1,650 per kg.
+
+Delivery Prompt: After the user selects a cylinder size, the app must always prompt them to choose between Standard Delivery or Express Delivery.
+
+Cart Calculation: The app will add the chosen delivery fee to the cylinder price in the cart:
+
+Standard Delivery: ₦1,500 fee
+
+Express Delivery: ₦2,000 fee
+
+Quantity: Users can specify the quantity of cylinders they wish to order.
+
+Cart & Checkout:
+
+Cart Summary: The app will have a dedicated cart page displaying a summary of the order. This page should have a clear, table-like layout with the following columns: Product, Price, Quantity, and Subtotal.
+
+Coupon Code: A section titled "Do you have a coupon?" will be included with an input field for a coupon code and an "APPLY COUPON" button.
+
+Checkout Flow: The checkout process will be a multi-step flow:
+
+LOGIN: The initial step will provide an option for users to log in.
+
+BILLING & SHIPPING: This section will capture the customer's details.
+
+SHIPPING: This section will be highlighted in the navigation. It allows users to specify if they want to ship to a different address and to add special delivery notes.
+
+ORDER INFO: A summary page to review all order details before final confirmation. It should have a table with Product and Subtotal columns. The product entry, for example, "Cooking Gas Cylinder Refills x 1," should also show the Cylinder Size (e.g., 3kg). The page will display the subtotal of the items, the shipping fee, and a final Total.
+
+PAYMENT INFO: This final step will be dedicated to payment. Users will select one of the following options using radio buttons:
+
+Direct Bank Transfer (EFT): A sub-section will provide detailed instructions for making a payment, including a bank account list, a reminder to use the Order ID as a reference, and a warning about fraudulent activity.
+
+Cash Payments: A simple option for users to pay with cash upon delivery.
+
+Terms & Conditions: Before placing the order, the user must check a box confirming they have read and agree to the website's terms and conditions.
+
+Place Order: The final step to complete the order is a prominent "PLACE ORDER" button.
+
+Navigation: The checkout pages will include "PREVIOUS," "NEXT," and "BACK TO CART" buttons for easy navigation.
+
+Order Confirmation (Order Received Page):
+
+Upon successful order placement with "Direct Bank Transfer," the app will navigate to an "Order Received" page.
+
+This page should display a "Thank you" message and a summary of the order.
+
+The summary should include: Order Number, Date, Email, Total (the final amount including delivery fee), and Payment Method (e.g., "Direct Bank Transfer (EFT)").
+
+The page will also re-display the bank transfer instructions and bank account details for the user to complete the payment.
+
+Order Tracking & Status:
+
+Real-Time Tracking: Implement a feature that allows users to track the driver's location USING THE traccar open source technology.
+and the status of their order using a unique order confirmation number that will be 
+generated when their order is successful, 
+
+Status Updates: The app should display key stages: "Driver on the way to pick up," "Cylinder at gas branch," "Cylinder on the way back," and "Delivered."
+
+
+This is a real-time logistics tracking web application. The goal is to display the live GPS location of
+  delivery drivers on a map and provide related features for a user to track their packages accurately.
+
+  Progress So Far
+
+ THIS WAS THE Initial project setup,
+ The project is in the early development stage.
+   * The initial project structure (a Next.js monorepo) is in place.
+   * Two user stories have been defined and approved:
+       1. Fixing real-time map updates: This suggests an initial version of the map exists but doesn't update
+          live.
+       2. Implementing a driver info pop-up: This is a new feature to be added.
+   * No development work has started on these stories yet.
+   * Formal planning documents like a Product Requirements Document (prd.md) and detailed Architecture
+     specifications are currently missing.
+
+  Complete Setup
+
+  The system is designed to work as follows:
+
+   1. GPS Data Source: A Traccar server is responsible for capturing live GPS coordinates from tracking devices.
+   2. Database: The data from Traccar is sent to a Supabase project, which acts as the central database. Supabase
+      is also used for its real-time capabilities to push live data to the frontend.
+   3. Tech Stack (Frontend):
+       * Framework: Next.js with React
+       * Language: TypeScript
+       * Mapping: Leaflet is used to render the map.
+
+NOW I WANT US THE CHANGE TO TRACCAR BUILT IN DATABASE WHICH BY DEFAULT USES H2(embedded database)
+
+SEE INSTRUCTIONS
+
+Technology Stack
+   - Frontend Framework: Next.js 15.5.4 with React 19.1.0
+   - UI Library: Tailwind CSS v4
+   - Mapping: Leaflet 1.9.4 with React-Leaflet v5.0.0
+   - State Management: React hooks (useState, useEffect, useCallback)
+   - API Communication: Custom Traccar API client
+   - Type Safety: TypeScript with shared types package
+   - Testing: Jest testing framework
+
+  Database
+  The application uses Traccar's built-in database system, which by default uses H2 (embedded database). The
+   H2 database is suitable for development and small-scale deployments, supporting up to approximately
+  1,000-2,000 devices.
+
+  For production deployments, Traccar can be configured to use:
+   - MySQL
+   - PostgreSQL
+   - Microsoft SQL Server
+
+  Traccar Server Version
+  We implemented the application to work with Traccar Server v6.10.0, which is the latest stable release as
+  of our development. This version provides:
+   - REST API for device and position data
+   - Session-based authentication
+   - Support for hundreds of GPS tracking device protocols
+   - Real-time tracking capabilities
+   - Geofencing features
+   - Event and alert management
+
+  Key Features Implemented
+   1. Real-time logistics tracking dashboard
+   2. Device status monitoring (active/inactive/maintenance)
+   3. Interactive map visualization with device positions
+   4. Route history tracking
+   5. Geofence management
+   6. Alert and event monitoring
+   7. Responsive UI with tabbed navigation
+
+I HAVE IMPLEMENTED THIS SETUP BEFORE AND THIS ISSUES CAME UP AND THIS WAS THE FIX:
+Problem Encountered
+  We faced a critical server-side rendering (SSR) issue in the Next.js application where Leaflet map
+  components were causing a "window is not defined" error during the build process. This prevented the
+  application from starting properly and displaying the logistics tracking dashboard.
+
+  Solution Implemented
+   1. Fixed SSR Issues: Converted all direct Leaflet component imports to dynamic imports with ssr: false to
+      prevent server-side execution
+   2. Fixed Authentication: Updated the Traccar API client to use the correct content type
+      (application/x-www-form-urlencoded) for login requests
+   3. Implemented Dynamic Imports: Applied proper dynamic loading patterns for all map-related components
+      across the application
+   4. Marker Icon Fix: Resolved Leaflet marker icon loading issues by properly configuring the icon paths for
+      Next.js
