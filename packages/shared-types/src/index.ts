@@ -1,3 +1,19 @@
+export interface CylinderOption {
+  kg: number;
+  value: string;
+  image: string;
+  label: string;
+}
+
+export interface CartItem {
+  id: string;
+  cylinder: CylinderOption;
+  quantity: number;
+  deliveryType: 'standard' | 'express';
+  deliveryFee: number;
+  itemPrice: number;
+}
+
 export interface User {
     id: number;
     name: string;
@@ -55,7 +71,7 @@ export interface Position {
 }
 
 export interface OrderDetails {
-  cartItems: any[]; // Simplified for now, can be more specific later
+  cartItems: CartItem[]; // Now using the specific CartItem interface
   totalAmount: number;
   paymentMethod: 'bankTransfer' | 'cash';
 }
